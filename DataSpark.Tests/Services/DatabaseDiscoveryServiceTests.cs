@@ -178,7 +178,7 @@ public class DatabaseDiscoveryServiceTests
             x => x.Log(
                 LogLevel.Information,
                 It.IsAny<EventId>(),
-                It.Is<It.IsAnyType>((v, t) => v.ToString()!.Contains("Discovering databases in directory")),
+                It.Is<It.IsAnyType>((v, t) => v!.ToString()!.Contains("Discovering databases in directory")),
                 It.IsAny<Exception>(),
                 It.IsAny<Func<It.IsAnyType, Exception?, string>>()),
             Times.AtLeastOnce);
@@ -187,7 +187,7 @@ public class DatabaseDiscoveryServiceTests
             x => x.Log(
                 LogLevel.Information,
                 It.IsAny<EventId>(),
-                It.Is<It.IsAnyType>((v, t) => v.ToString()!.Contains("Discovered 1 databases")),
+                It.Is<It.IsAnyType>((v, t) => v!.ToString()!.Contains("Discovered 1 databases")),
                 It.IsAny<Exception>(),
                 It.IsAny<Func<It.IsAnyType, Exception?, string>>()),
             Times.Once);
@@ -207,7 +207,7 @@ public class DatabaseDiscoveryServiceTests
             x => x.Log(
                 LogLevel.Warning,
                 It.IsAny<EventId>(),
-                It.Is<It.IsAnyType>((v, t) => v.ToString()!.Contains("Directory does not exist")),
+                It.Is<It.IsAnyType>((v, t) => v!.ToString()!.Contains("Directory does not exist")),
                 It.IsAny<Exception>(),
                 It.IsAny<Func<It.IsAnyType, Exception?, string>>()),
             Times.Once);

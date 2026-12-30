@@ -1,13 +1,13 @@
 # DataSpark
 
-[![.NET](https://img.shields.io/badge/.NET-10.0-blue.svg)](https://dotnet.microsoft.com/download/dotnet/10.0)
+[![.NET](https://img.shields.io/badge/.NET-11.0-blue.svg)](https://dotnet.microsoft.com/download/dotnet/11.0)
 [![Build](https://img.shields.io/github/actions/workflow/status/markhazleton/DataSpark/ci.yml?branch=main)](https://github.com/markhazleton/DataSpark/actions)
 [![Coverage](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/markhazleton/DataSpark/main/coverage-badge.json)](#testing)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 **Live Site**: [https://data.makeboldspark.com](https://data.makeboldspark.com)
 
-A .NET 10 toolkit for working with SQLite databases: discover files, export tables to CSV, inspect schema, and generate C# DTOs. The solution includes a CLI, a web UI, a core library, tests, and benchmarks.
+A .NET 11 toolkit for working with SQLite databases: discover files, export tables to CSV, inspect schema, and generate C# DTOs. The solution includes a CLI, a web UI, a core library, tests, and benchmarks.
 
 ## Projects
 
@@ -30,7 +30,7 @@ A .NET 10 toolkit for working with SQLite databases: discover files, export tabl
 
 Prerequisites:
 
-- .NET 10.0 SDK
+- .NET 11 SDK
 - Node.js (only if you want to build `DataSpark.Web` frontend assets)
 
 Build everything:
@@ -105,7 +105,7 @@ DataSpark/
 
 ## About
 
-DataSpark is a .NET 10 toolkit that demonstrates SQLite database discovery, CSV export, schema inspection, and C# DTO generation through both a CLI and a web UI. The live deployment is available at [https://data.makeboldspark.com](https://data.makeboldspark.com).
+DataSpark is a .NET 11 toolkit that demonstrates SQLite database discovery, CSV export, schema inspection, and C# DTO generation through both a CLI and a web UI. The live deployment is available at [https://data.makeboldspark.com](https://data.makeboldspark.com).
 
 > Built by [Mark Hazleton](https://markhazleton.com) — Mark Hazleton, Solutions Architect
 > DataSpark is part of the [Make Bold Spark](https://makeboldspark.com) portfolio of technical demonstrations.

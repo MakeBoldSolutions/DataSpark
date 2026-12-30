@@ -13,7 +13,7 @@
         <AssemblyDescription>BenchmarkDotNet performance benchmarks for core DataSpark services</AssemblyDescription>
     </PropertyGroup>
     <ItemGroup>
-        <PackageReference Include="BenchmarkDotNet" Version="0.15.8" />
+        <PackageReference Include="BenchmarkDotNet" Version="0.16.0-preview.2" />
         <PackageReference Include="Microsoft.Data.Sqlite" Version="11.0.1" />
         <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="11.0.1" />
         <PackageReference Include="Microsoft.Extensions.Logging" Version="11.0.1" />

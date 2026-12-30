@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
     <PropertyGroup>
-        <TargetFramework>net10.0</TargetFramework>
+        <TargetFramework>net11.0</TargetFramework>
         <AssemblyName>DataSpark.Tests</AssemblyName>
         <RootNamespace>DataSpark.Tests</RootNamespace>
         <ImplicitUsings>enable</ImplicitUsings>
@@ -19,13 +19,11 @@
             <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
             <PrivateAssets>all</PrivateAssets>
         </PackageReference>
-        <PackageReference Include="Microsoft.Extensions.Options" Version="10.0.16" />
-        <PackageReference Include="Microsoft.Extensions.Logging" Version="10.0.16" />
-        <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="10.0.16" />
+        <PackageReference Include="Microsoft.Extensions.Logging" Version="11.0.1" />
         <PackageReference Include="Moq" Version="4.21.0" />
-        <PackageReference Include="Microsoft.Data.Sqlite" Version="10.0.16" />
+        <PackageReference Include="Microsoft.Data.Sqlite" Version="11.0.1" />
         <PackageReference Include="FluentAssertions" Version="8.12.1" />
-        <PackageReference Include="Microsoft.AspNetCore.Mvc.Testing" Version="10.0.16" />
+        <PackageReference Include="Microsoft.AspNetCore.Mvc.Testing" Version="11.0.1" />
     </ItemGroup>
 
     <ItemGroup>

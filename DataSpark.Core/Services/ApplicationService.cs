@@ -96,7 +96,7 @@ public sealed class ApplicationService
     /// <summary>
     /// Exports all databases with table filtering and optional delimiter/header overrides.
     /// </summary>
-    public async Task ExportDatabasesAsync(string databasePath, string outputPath, IEnumerable<string> tablesFilter, string? delimiter, bool? includeHeaders, CancellationToken cancellationToken = default)
+    public async Task ExportDatabasesAsync(string databasePath, string outputPath, IEnumerable<string>? tablesFilter, string? delimiter, bool? includeHeaders, CancellationToken cancellationToken = default)
     {
         _logger.LogInformation("Starting database export operation (filtered)");
         _logger.LogInformation("Database path: {DatabasePath}", databasePath);

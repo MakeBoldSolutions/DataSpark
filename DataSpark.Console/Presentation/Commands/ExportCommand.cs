@@ -89,11 +89,11 @@ internal static class ExportCommand
         return inputPath;
     }
 
-    private static IReadOnlyList<string> ParseTables(string? tables)
+    private static IReadOnlyList<string>? ParseTables(string? tables)
     {
         if (string.IsNullOrWhiteSpace(tables))
         {
-            return [];
+            return null; // no filter: export every table
         }
 
         return tables

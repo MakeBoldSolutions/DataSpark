@@ -58,7 +58,8 @@ public static class Program
         Host.CreateDefaultBuilder(args)
             .ConfigureAppConfiguration((context, config) =>
             {
-                config.AddJsonFile("appsettings.json", optional: false, reloadOnChange: true);
+                // The settings sit beside the program, whatever folder it is run from
+                config.AddJsonFile(Path.Combine(AppContext.BaseDirectory, "appsettings.json"), optional: false, reloadOnChange: true);
                 config.AddCommandLine(args);
             })
             .ConfigureServices((context, services) =>
@@ -73,6 +74,7 @@ public static class Program
                 services.AddScoped<IExportService, ExportService>();
                 services.AddScoped<ISchemaService, SchemaService>();
                 services.AddScoped<ICodeGenerationService, CodeGenerationService>();
+                services.AddScoped<ISchemaReportSink, LoggingSchemaReportSink>();
                 services.AddScoped<ApplicationService>();
             })
             .ConfigureLogging(logging =>

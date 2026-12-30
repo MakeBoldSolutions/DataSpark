@@ -26,7 +26,10 @@ internal static class GenerateCommand
             Description = "Namespace for generated classes",
             DefaultValueFactory = _ => "DataSpark.Models"
         };
-        var tableOption = new Option<string?>("--table", "Specific table name");
+        var tableOption = new Option<string?>("--table")
+        {
+            Description = "Specific table name"
+        };
 
         command.Add(pathOption);
         command.Add(outputOption);

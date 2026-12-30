@@ -21,7 +21,10 @@ internal static class SchemaCommand
             Description = "Output format: text|json|markdown",
             DefaultValueFactory = _ => "text"
         };
-        var tableOption = new Option<string?>("--table", "Specific table name");
+        var tableOption = new Option<string?>("--table")
+        {
+            Description = "Specific table name"
+        };
 
         command.Add(pathOption);
         command.Add(formatOption);

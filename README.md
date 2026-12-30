@@ -1,11 +1,15 @@
 # DataSpark
 
+> **This repository is retired and no longer maintained.**
+>
+> For CSV loading, column profiles, pivot tables and chart data, use the [WebSpark.DataSpark](https://www.nuget.org/packages/WebSpark.DataSpark/) package ([source](https://github.com/MakeBoldSolutions/NuGet/tree/main/src/WebSpark.DataSpark), [demo](https://demo.makeboldspark.com/data)).
+>
+> The SQLite tools, command-line program and web interface here have no replacement in that package. The code stays available to read and reuse under the MIT license.
+
 [![.NET](https://img.shields.io/badge/.NET-11.0-blue.svg)](https://dotnet.microsoft.com/download/dotnet/11.0)
 [![Build](https://img.shields.io/github/actions/workflow/status/markhazleton/DataSpark/ci.yml?branch=main)](https://github.com/markhazleton/DataSpark/actions)
 [![Coverage](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/markhazleton/DataSpark/main/coverage-badge.json)](#testing)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-
-**Live Site**: [https://data.makeboldspark.com](https://data.makeboldspark.com)
 
 A .NET 11 toolkit for working with SQLite databases: discover files, export tables to CSV, inspect schema, and generate C# DTOs. The solution includes a CLI, a web UI, a core library, tests, and benchmarks.
 
@@ -105,7 +109,7 @@ DataSpark/
 
 ## About
 
-DataSpark is a .NET 11 toolkit that demonstrates SQLite database discovery, CSV export, schema inspection, and C# DTO generation through both a CLI and a web UI. The live deployment is available at [https://data.makeboldspark.com](https://data.makeboldspark.com).
+DataSpark is a .NET 11 toolkit that demonstrates SQLite database discovery, CSV export, schema inspection, and C# DTO generation through both a CLI and a web UI.
 
 > Built by [Mark Hazleton](https://markhazleton.com) — Mark Hazleton, Solutions Architect
 > DataSpark is part of the [Make Bold Spark](https://makeboldspark.com) portfolio of technical demonstrations.
